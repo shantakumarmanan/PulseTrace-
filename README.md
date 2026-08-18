@@ -3,7 +3,7 @@
 > **Resilient Data Ingestion & API Telemetry Platform**  
 > *Built for the Acdyon Technologies Engineering Frontend Challenge — "Build It Like You Mean It"*
 
-[![Live Deployment](https://img.shields.io/badge/Live_Demo-acdyon--assessment--pulsetrace.netlify.app-4F46E5?style=for-the-badge&logo=netlify)](https://acdyon-assessment-pulsetrace.netlify.app)
+
 [![Track](https://img.shields.io/badge/Challenge_Track-Part_2:_Premium_Home_Page-10B981?style=for-the-badge)](DECISIONS.md)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Page_Routing-indigo?style=for-the-badge)](#dedicated-pages)
 
