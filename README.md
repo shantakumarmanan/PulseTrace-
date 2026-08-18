@@ -61,10 +61,7 @@ npm run build
 
 ---
 
-## 🚀 Live Production Deployment
 
-- **Production URL**: [https://acdyon-assessment-pulsetrace.netlify.app](https://acdyon-assessment-pulsetrace.netlify.app)
-- **Deployed via**: Netlify CLI (`npx netlify deploy --prod`)
 
 ---
 
